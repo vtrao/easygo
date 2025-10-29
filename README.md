@@ -1,8 +1,10 @@
+
 # Introduction
+
 
 The Dropwizard example application was developed to, as its name implies, provide examples of some of the features
 present in Dropwizard.
-
+[Need to update this]
 # Overview
 
 Included with this application is an example of the optional DB API module. The examples provided illustrate a few of
